@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite both authors and the version DOI when referencing this research candidate."
+title: "EIT Program Lang V2.7.7 — Research Candidate R2 (receipt verifier, NOT FINAL)"
+type: software
+version: "2.7.7-research.1"
+authors:
+  - family-names: Mladenovski
+    given-names: Toni
+    orcid: "https://orcid.org/0009-0009-8343-662X"
+  - family-names: Mladenski
+    given-names: Mihail
+doi: "10.5281/zenodo.23783940"
+license: PolyForm-Noncommercial-1.0.0
+repository-code: "https://github.com/eit-orbitos/EIT-Program-Lang-"
