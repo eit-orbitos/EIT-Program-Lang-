@@ -2,7 +2,9 @@ cff-version: 1.2.0
 message: >-
   If you use this software or rely on it in research, please cite it as below
   and identify Toni Mladenovski as the original author.
-  See CITATION-POLICY.md.
+  See CITATION-POLICY.md. For Research Candidate v2.7.7 R2, cite
+  Toni Mladenovski and Mihail Mladenski using citations/2.7.7-research.1/CITATION.cff
+  (https://doi.org/10.5281/zenodo.23783940).
 type: software
 title: "EIT Program Lang — NOVA Q"
 abstract: >-
